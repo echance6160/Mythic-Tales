@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Kingdom Hearts III + Re Mind | MythicTales</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; }
+        h1, h2, h5, .navbar-brand { font-family: 'Cinzel', serif; }
+        .navbar-custom { background-color: rgba(15, 23, 42, 0.95); border-bottom: 1px solid #334155; }
+        .detail-banner { background-color: #1e293b; border: 1px solid #334155; border-radius: 14px; }
+        .badge-purple { background-color: #7c3aed; color: #ffffff; }
+        .btn-gold { background-color: #f59e0b; color: #0f172a; font-weight: 700; border: none; }
+        .btn-gold:hover { background-color: #d97706; color: #0f172a; }
+        footer { background-color: #090e1a; border-top: 1px solid #1e293b; }
+    </style>
+
+</head>
+<body>
+    <nav class='navbar navbar-expand-lg navbar-dark navbar-custom sticky-top'>
+        <div class='container'>
+            <a class='navbar-brand fw-bold fs-4 text-warning' href='index.html'><i class='bi bi-shield-shaded me-2'></i>MythicTales</a>
+            <a class='index.html#deals' class='btn btn-outline-light btn-sm'><i class=' bi bi-arrow-left me-1'></i>Back to All Deals</a>
+        </div>
+    </nav>
+    
+    <main class='container py-5'>
+        <div class='detail-banner p-4 p-lg-5 shadow'>
+            <div class='row g-4 align-item-center'>
+                <div class='col-lg-5'>
+                    <img src='images/kh3-remind.jpg' class='img-fluid rounded-3 border border-warning' alt='Kingdom Hearts III + Re Mind'>
+                </div>
+                <div class='col-lg-7'>
+                    <span class='badge badge-purple mb-2'>Action RPG . PC, PS5 & Xbox</span>
+                    <h1 class='display-5 fw-bold text-white mb-3'>Kingdom Hearts III Re Mind</h1>
+                    <p class='text-light opacity-75 mb-4'>
+                        Join Sora, Donald, and Goofy on an unforgettable journey across Disney and Pixar Worlds. Unleash Keyblade transformations, team attacks, and experiance the complete Re Mind story expansion.
+                    </p>
+                    <div class='d-flex align-items-center gap-3 mb-4'>
+                        <span class='display-6 fw-bold text-warning'>$26.99</span>
+                        <span class='fs-4 text-decoration-line-through text-secondary'>$59.99</span>
+                        <span class='badge bg-warning text-dark fs-6'>55% OFF</span>
+                    </div>
+                    <div class='p-3 rounded bg-dark border border-scondary mb-4 d-flex justify-content-between align-items-center'>
+                        <small class='text-secondary d-block'>VERIFIED PROMO CODE:</small>
+                        <span id='promocode' class='fs-4 fw-bold text-white'>KH3REMIND55</span>
+                    </div>
+                    <button class='btn btn-gold' id='copyBtn' onclick='copycode()'><i class='bi bi-clipboard me-1'></i>Copy Code</button>
+                </div>
+                <h5 class='fw-bold text-warning mb-2'>Deal Highlighs:</h5>
+                <ul class='text-secondary small'>
+                    <li>Includes the full Kingdom Hearts III base game plus the Re Mind DLC episode</li>
+                    <li>Features Limit cut Episode boss battles and secret Episode</li>
+                    <li>Redeemable on Steam, PlayStation Store, or Xbox</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    
+    <footer class='py-4 mt-5 text-center'>
+        <p class='text-secondary small mb-0'>&copy; 2026 MythicTales RPG Deals Hub. Created by Eli Chance.</p>
+    </footer>
+    <script>
+        function copyCode() {
+            navigator.clipboard.writeText(documant.getElementById('promocode').textContent);
+            document.getElementById('copyBtn').innerHTML = '<i class="bi bi-check2 me-1"></i> Copied!';
+        }
+    </script>
+</body>
+</html>        

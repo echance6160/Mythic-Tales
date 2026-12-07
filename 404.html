@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Quest Not Found | MythicTales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+        background-color: #0f172a;
+        color: #f8fafc;
+        font-family: 'Inter', sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        }
+        h1, h2, .navbar-brand {
+        font-family: 'Cinzel', serif;
+        }
+        .navbar-custom {
+        background-color: rgba(15, 23, 42, 0.95);
+        border-bottom: 1px solid #334155;
+        }
+        .error-box {
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        max-width: 620px;
+        }
+        .badge-purple {
+        background-color: #7c3aed;
+        color: #ffffff;
+        }
+        .btn-gold {
+        background-color: #f59e0b;
+        color: #0f172a;
+        font-weight: 700;
+        border: none;
+        transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        .btn-gold:hover {
+        background-color: #d97706;
+        color: #0f172a;
+        transform: translateY(-2px);
+        }
+        footer {
+        background-color: #090e1a;
+        border-top: 1px solid #1e293b;
+        margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 text-warning" href="index.html">
+                <i class="bi bi-shield-shaded me-2"></i>MythicTales
+            </a>
+        </div>
+    </nav>
+
+    <main class="container my-auto py-5 d-flex justify-content-center align-items-center">
+        <div class="error-box p-4 p-md-5 text-center shadow">
+            <span class="badge badge-purple px-3 py-2 mb-3 text-uppercase">
+                <i class="bi bi-exclamation-triangle-fill me-1"></i> Error 404 • Dead End
+            </span>
+            <h1 class="display-1 fw-bold text-warning mb-2">404</h1>
+            <h2 class="h3 fw-bold text-white mb-3">Quest Not Found</h2>
+            <p class="text-secondary mb-4">
+                Looks like you wandered off the main map! The treasure chest or deal page you're looking for has either moved, expired, or never existed in this realm.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="index.html" class="btn btn-gold btn-lg px-4">
+                    <i class="bi bi-house-door-fill me-2"></i>Return to Base Camp
+                </a>
+                <a href="index.html#deals" class="btn btn-outline-light btn-lg px-4">
+                    Browse Active Deals
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 text-center">
+        <p class="text-secondary small mb-0">&copy; 2026 MythicTales RPG Deals Hub. Created by Eli Chance.</p>
+    </footer>
+
+</body>
+</html>
+

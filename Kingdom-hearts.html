@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kingdom Hearts Collection Masterpiece | MythicTales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; font-family: 'Inter', sans-serif; }
+        h1, h2, h5, .navbar-brand { font-family: 'Cinzel', serif; }
+        .navbar-custom { background-color: rgba(15, 23, 42, 0.95); border-bottom: 1px solid #334155; }
+        .detail-banner { background-color: #1e293b; border: 1px solid #334155; border-radius: 14px; }
+        .badge-purple { background-color: #7c3aed; color: #ffffff; }
+        .btn-gold { background-color: #f59e0b; color: #0f172a; font-weight: 700; border: none; }
+        .btn-gold:hover { background-color: #d97706; color: #0f172a; }
+        footer { background-color: #090e1a; border-top: 1px solid #1e293b; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 text-warning" href="index.html"><i class="bi bi-shield-shaded me-2"></i>MythicLoot</a>
+            <a href="index.html#deals" class="btn btn-outline-light btn-sm"><i class="bi bi-arrow-left me-1"></i> Back to All Deals</a>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="detail-banner p-4 p-lg-5 shadow">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                    <img src="images/kh3-remind.jpg" class="img-fluid rounded-3 border border-warning" alt="Kingdom Hearts Integrum Masterpiece">
+                </div>
+                <div class="col-lg-7">
+                    <span class="badge badge-purple mb-2">Action RPG • Complete Saga Bundle</span>
+                    <h1 class="display-5 fw-bold text-white mb-3">Kingdom Hearts Integrum Masterpiece</h1>
+                    <p class="text-light opacity-75 mb-4">
+                        Experience the entire Dark Seeker Saga in one complete collection. Includes Kingdom Hearts HD 1.5 + 2.5 ReMIX, HD 2.8 Final Chapter Prologue, and Kingdom Hearts III + Re Mind DLC.
+                    </p>
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <span class="display-6 fw-bold text-warning">$39.99</span>
+                        <span class="fs-4 text-decoration-line-through text-secondary">$99.99</span>
+                        <span class="badge bg-warning text-dark fs-6">60% OFF</span>
+                    </div>
+                    <div class="p-3 rounded bg-dark border border-secondary mb-4 d-flex justify-content-between align-items-center">
+                        <div>
+                            <small class="text-secondary d-block">VERIFIED PROMO CODE:</small>
+                            <span id="promoCode" class="fs-4 fw-bold text-white">KEYBLADE60</span>
+                        </div>
+                        <button class="btn btn-gold" id="copyBtn" onclick="copyCode()"><i class="bi bi-clipboard me-1"></i> Copy Code</button>
+                    </div>
+                    <h5 class="fw-bold text-warning mb-2">Included in This Bundle:</h5>
+                    <ul class="text-secondary small">
+                        <li>Kingdom Hearts HD 1.5 + 2.5 ReMIX (4 playable titles + 2 HD cinematics)</li>
+                        <li>Kingdom Hearts HD 2.8 Final Chapter Prologue</li>
+                        <li>Kingdom Hearts III + Re Mind DLC Expansion</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 mt-5 text-center">
+        <p class="text-secondary small mb-0">&copy; 2026 MythicTales RPG Deals Hub. Created by Eli Chance.</p>
+    </footer>
+    <script>
+        function copyCode() {
+        navigator.clipboard.writeText(document.getElementById('promoCode').textContent);
+        document.getElementById('copyBtn').innerHTML = '<i class="bi bi-check2 me-1"></i> Copied!';
+        }
+    </script>
+</body>
+</html>
+
